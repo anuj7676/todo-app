@@ -1,10 +1,5 @@
-import { useEffect, useState } from 'react'
+import { redirect } from 'next/navigation'
 
-export default function Page() {
-  const [todos, setTodos] = useState([])
-  useEffect(() => {
-    fetch('/api/todos')
-      .then((r) => r.json())
-      .then((data) => setTodos(data))
-  }, [])
+export default function Home() {
+  redirect('/todo')
 }
